@@ -1,5 +1,5 @@
+import React, { useState } from 'react';
 import { BookOpen, Menu, X } from 'lucide-react';
-import { useState } from 'react';
 export default function Header({onAuth}) {
  const [open,setOpen]=useState(false);
  const links=[['Home','#home'],['Reviewers','#reviewers'],['Question Bank','#question-bank'],['Practice Tests','#practice'],['Mock Exams','#mock'],['Resources','#resources']];

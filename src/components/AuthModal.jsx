@@ -1,4 +1,4 @@
-import {useState} from 'react';
+import React, {useState} from 'react';
 import {supabase} from '../lib/supabase';
 export default function AuthModal({mode,onClose}){
  const [kind,setKind]=useState(mode),[email,setEmail]=useState(''),[password,setPassword]=useState(''),[name,setName]=useState(''),[busy,setBusy]=useState(false),[message,setMessage]=useState('');
