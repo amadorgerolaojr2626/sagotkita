@@ -174,3 +174,12 @@ button{font:inherit}
 .profile-tool-grid .lesson-row{width:100%;text-align:left;cursor:pointer}
 .profile-tool-grid .lesson-row>svg:first-child{color:#0a9e98}
 @media(max-width:760px){.practice-choice-grid{grid-template-columns:1fr}.review-intro{align-items:flex-start}.side-link{padding:10px 13px;font-size:13px}}
+/* Homepage simplification: keep dashboard actions focused and avoid repeating sidebar destinations */
+.dashboard-welcome-clean{align-items:center}
+.dashboard-start{margin-top:20px;display:inline-flex;align-items:center;gap:8px}
+.dashboard-compact-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+.dashboard-continue{margin-top:16px}
+.dashboard-progress-link{margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.dashboard-progress-link h2{margin:6px 0}
+.dashboard-progress-link .button{flex-shrink:0}
+@media(max-width:600px){.dashboard-compact-stats{grid-template-columns:1fr}.dashboard-progress-link{align-items:flex-start;flex-direction:column}}
