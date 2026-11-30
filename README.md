@@ -30,3 +30,9 @@ The top bar contains the SagotKita brand and account actions only. The dashboard
 This package finalizes the frontend navigation and dashboard layout. Some content is still sample/preview content. Guest progress storage, Supabase progress synchronization, guest-to-account migration/merge prompts, full reviewer content, real question management, CSV import, secure administrator authorization, and the full timed examination engine still require implementation and testing. The admin preview is not exposed in the student navigation and must not be used for real administration until role checks and Row Level Security are configured.
 
 Do not commit `.env` or expose Supabase service-role keys in the browser.
+
+## Answer feedback behavior
+- In the Question Bank and Practice Tests, learners select an option and press **Check answer** before feedback is revealed.
+- After checking, an incorrect selected option is highlighted in red and the correct option is highlighted in green.
+- The explanation panel uses green styling and appears only after the answer is checked.
+- The current Mock Examination page is still an introductory preview; its timed exam and post-submission review are not implemented yet.
